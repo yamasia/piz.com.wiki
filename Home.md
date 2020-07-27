@@ -1,2 +1,2 @@
 Welcome to the piz.com wiki!
-はじめまして　piz wiki へようこそ。
+はじめまして　、piz wiki へようこそ。
